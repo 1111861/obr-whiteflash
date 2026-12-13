@@ -4,11 +4,11 @@
   "manifest_version": 1,
   "author": "Whiteflash",
   "description": "全桌同步的白闪转场与符卡音效，可在转场期间切换 Phases Automated 阶段，且不写入阶段存档。",
-  "icon": "/icon.svg",
+  "icon": "/obr-whiteflash/public/icon.svg",
   "action": {
     "title": "白闪转场",
-    "icon": "/icon.svg",
-    "popover": "/",
+    "icon": "/obr-whiteflash/public/icon.svg",
+    "popover": "/obr-whiteflash/",
     "height": 700,
     "width": 380
   },
