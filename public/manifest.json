@@ -1,0 +1,22 @@
+{
+  "name": "白闪转场 · 符卡展开",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "author": "Whiteflash",
+  "description": "全桌同步的白闪转场与符卡音效，可在转场期间切换 Phases Automated 阶段，且不写入阶段存档。",
+  "icon": "/icon.svg",
+  "action": {
+    "title": "白闪转场",
+    "icon": "/icon.svg",
+    "popover": "/",
+    "height": 700,
+    "width": 380
+  },
+  "background_url": "/background.html",
+  "permissions": [
+    {
+      "name": "autoplay",
+      "reason": "在转场期间为所有玩家自动播放符卡展开音效"
+    }
+  ]
+}

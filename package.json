@@ -1,0 +1,25 @@
+{
+  "name": "owlbear-whiteflash",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Owlbear Rodeo white-flash transition with synchronized sound and Phases Automated integration",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run --pool=threads"
+  },
+  "dependencies": {
+    "@owlbear-rodeo/sdk": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
