@@ -8,7 +8,9 @@
     "node": ">=20.19"
   },
   "scripts": {
+    "predev": "node scripts/sync-manifest.mjs",
     "dev": "vite",
+    "prebuild": "node scripts/sync-manifest.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run --pool=threads"

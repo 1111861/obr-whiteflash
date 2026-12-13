@@ -193,8 +193,8 @@ Phases Automated 把数据分成两类：
 
 ```text
 owlbear-whiteflash/
+├─ manifest.json             # Owlbear 扩展清单（项目根目录，源文件）
 ├─ public/
-│  ├─ manifest.json          # Owlbear 扩展清单
 │  ├─ icon.svg
 │  └─ sfx/spellcard-unfold.wav
 ├─ src/
@@ -210,12 +210,20 @@ owlbear-whiteflash/
 │     ├─ timeline.ts         # 白闪时间轴
 │     ├─ phaseSnapshot.ts    # 纯函数：读取/套用阶段快照
 │     └─ phaseAutomation.ts  # 安全切换阶段（不写 phaseN）
+├─ scripts/
+│  └─ sync-manifest.mjs      # 构建/开发前把根目录清单复制到 public
 ├─ tests/                    # Vitest 单元测试 + mock OBR 集成测试
 ├─ index.html                # 控制面板入口
 ├─ background.html           # background 入口
 ├─ overlay.html              # 全屏白闪入口
 └─ vite.config.ts
 ```
+
+`manifest.json` 只保留在项目根目录。`npm run dev` / `npm run build` 会自动把它复制到 `public/manifest.json`，再由 Vite 输出到 `dist/manifest.json`，所以：
+
+- **GitHub 仓库提交根目录的 `manifest.json`**；
+- 不要提交自动生成的 `public/manifest.json`（已在 `.gitignore` 中忽略）；
+- 实际安装时仍然使用部署后的 `dist/manifest.json`（或 dist 压缩包里的那一份）。
 
 ---
 
