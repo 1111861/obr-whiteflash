@@ -8,7 +8,7 @@
   "action": {
     "title": "白闪转场",
     "icon": "/obr-whiteflash/public/icon.svg",
-    "popover": "/obr-whiteflash/",
+    "popover": "/obr-whiteflash/index.html",
     "height": 700,
     "width": 380
   },
